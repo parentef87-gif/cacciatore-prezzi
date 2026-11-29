@@ -420,6 +420,9 @@ saltatio-mortis-shop.com
 # ===== Trovati in automatico il 28/11/2026 10:43 =====
 battistoni.com
 
+# ===== Trovati in automatico il 29/11/2026 23:34 =====
+toraedizioni.it
+
 # Scartati (valuta non in euro)
 # tcg-corner.com      (dollari)
 # pokemonplug.com     (dollari)
