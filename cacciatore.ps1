@@ -91,7 +91,7 @@ function Avvisa($negozio, $titolo, $vecchio, $nuovo, $motivo, $url) {
     $testo = "$titolo`n$vecchio $EUR -> $nuovo $EUR ($motivo)"
     if (-not (Negozio-Ammesso $negozio)) { Scrivi-Log "FILTRATO (negozio non .it/.com/noto) [$negozio] $titolo : $vecchio -> $nuovo ($motivo) $url"; return }
     Scrivi-Log "AVVISO [$negozio] $titolo : $vecchio -> $nuovo ($motivo) $url"
-    Notifica-Telegram ("ERRORE DI PREZZO? - $negozio`n$testo`n$url")
+    # 30/11/2026 (utente): le offerte vanno SOLO nel canale (Pubblica-Canale), non piu in privato sul bot Cacciatore
 }
 
 if ($Prova) {
