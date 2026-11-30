@@ -2725,3 +2725,4 @@ lockhart
 hatsunemiku
 ultrapropromo
 dmnmshop
+wasp
