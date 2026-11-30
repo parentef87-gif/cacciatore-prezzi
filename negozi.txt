@@ -426,6 +426,9 @@ toraedizioni.it
 # ===== Trovati in automatico il 30/11/2026 12:51 =====
 annisokay.com
 
+# ===== Trovati in automatico il 30/11/2026 15:55 =====
+dominum-shop.com
+
 # Scartati (valuta non in euro)
 # tcg-corner.com      (dollari)
 # pokemonplug.com     (dollari)
