@@ -423,6 +423,9 @@ battistoni.com
 # ===== Trovati in automatico il 29/11/2026 23:34 =====
 toraedizioni.it
 
+# ===== Trovati in automatico il 30/11/2026 12:51 =====
+annisokay.com
+
 # Scartati (valuta non in euro)
 # tcg-corner.com      (dollari)
 # pokemonplug.com     (dollari)
