@@ -429,6 +429,9 @@ annisokay.com
 # ===== Trovati in automatico il 30/11/2026 15:55 =====
 dominum-shop.com
 
+# ===== Trovati in automatico il 01/12/2026 00:49 =====
+redglove.es
+
 # Scartati (valuta non in euro)
 # tcg-corner.com      (dollari)
 # pokemonplug.com     (dollari)

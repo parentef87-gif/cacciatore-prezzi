@@ -2726,3 +2726,6 @@ hatsunemiku
 ultrapropromo
 dmnmshop
 wasp
+shockdom
+redglove
+goliath
