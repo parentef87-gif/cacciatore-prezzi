@@ -438,6 +438,9 @@ sportgarrido.com
 goxter.es
 knockout-couture.com
 
+# ===== Trovati in automatico il 01/12/2026 12:02 =====
+aeyde.com
+
 # Scartati (valuta non in euro)
 # tcg-corner.com      (dollari)
 # pokemonplug.com     (dollari)
