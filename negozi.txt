@@ -432,6 +432,12 @@ dominum-shop.com
 # ===== Trovati in automatico il 01/12/2026 00:49 =====
 redglove.es
 
+# ===== Trovati in automatico il 01/12/2026 03:01 =====
+redgloveboxing.com
+sportgarrido.com
+goxter.es
+knockout-couture.com
+
 # Scartati (valuta non in euro)
 # tcg-corner.com      (dollari)
 # pokemonplug.com     (dollari)
