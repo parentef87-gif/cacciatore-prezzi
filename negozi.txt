@@ -444,6 +444,9 @@ aeyde.com
 # ===== Trovati in automatico il 02/12/2026 10:16 =====
 haloedition.com
 
+# ===== Trovati in automatico il 02/12/2026 13:00 =====
+suede.it
+
 # Scartati (valuta non in euro)
 # tcg-corner.com      (dollari)
 # pokemonplug.com     (dollari)
