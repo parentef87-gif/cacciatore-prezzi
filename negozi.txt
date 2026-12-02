@@ -441,6 +441,9 @@ knockout-couture.com
 # ===== Trovati in automatico il 01/12/2026 12:02 =====
 aeyde.com
 
+# ===== Trovati in automatico il 02/12/2026 10:16 =====
+haloedition.com
+
 # Scartati (valuta non in euro)
 # tcg-corner.com      (dollari)
 # pokemonplug.com     (dollari)
