@@ -447,6 +447,10 @@ haloedition.com
 # ===== Trovati in automatico il 02/12/2026 13:00 =====
 suede.it
 
+# ===== Trovati in automatico il 02/12/2026 16:21 =====
+cinturondemoda.com
+kinglouie.com
+
 # Scartati (valuta non in euro)
 # tcg-corner.com      (dollari)
 # pokemonplug.com     (dollari)
