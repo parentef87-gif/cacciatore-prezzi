@@ -451,6 +451,9 @@ suede.it
 cinturondemoda.com
 kinglouie.com
 
+# ===== Trovati in automatico il 03/12/2026 16:20 =====
+mentalathletic.com
+
 # Scartati (valuta non in euro)
 # tcg-corner.com      (dollari)
 # pokemonplug.com     (dollari)
