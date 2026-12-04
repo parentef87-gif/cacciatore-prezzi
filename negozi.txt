@@ -464,6 +464,11 @@ polar.it
 adish.it
 fillingpieces.com
 
+# ===== Trovati in automatico il 04/12/2026 13:08 =====
+justineclenquet.com
+pretaporter.com
+alancrocetti.com
+
 # Scartati (valuta non in euro)
 # tcg-corner.com      (dollari)
 # pokemonplug.com     (dollari)
