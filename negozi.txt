@@ -457,6 +457,13 @@ mentalathletic.com
 # ===== Trovati in automatico il 04/12/2026 10:04 =====
 thewonderyears.be
 
+# ===== Trovati in automatico il 04/12/2026 11:58 =====
+legramme.com
+yumeyume.eu
+polar.it
+adish.it
+fillingpieces.com
+
 # Scartati (valuta non in euro)
 # tcg-corner.com      (dollari)
 # pokemonplug.com     (dollari)
