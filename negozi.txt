@@ -454,6 +454,9 @@ kinglouie.com
 # ===== Trovati in automatico il 03/12/2026 16:20 =====
 mentalathletic.com
 
+# ===== Trovati in automatico il 04/12/2026 10:04 =====
+thewonderyears.be
+
 # Scartati (valuta non in euro)
 # tcg-corner.com      (dollari)
 # pokemonplug.com     (dollari)
