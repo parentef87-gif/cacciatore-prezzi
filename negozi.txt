@@ -475,6 +475,10 @@ www.izipizi.com
 # ===== Trovati in automatico il 04/12/2026 16:54 =====
 marineserre.com
 
+# ===== Trovati in automatico il 07/12/2026 23:49 =====
+gestalten.com
+frizbeeceramics.com
+
 # Scartati (valuta non in euro)
 # tcg-corner.com      (dollari)
 # pokemonplug.com     (dollari)
