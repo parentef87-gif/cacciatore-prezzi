@@ -479,6 +479,9 @@ marineserre.com
 gestalten.com
 frizbeeceramics.com
 
+# ===== Trovati in automatico il 08/12/2026 00:45 =====
+teneues.com
+
 # Scartati (valuta non in euro)
 # tcg-corner.com      (dollari)
 # pokemonplug.com     (dollari)
