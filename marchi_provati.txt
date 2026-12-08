@@ -3097,3 +3097,6 @@ animalsasleaders
 arankai
 killstarxalchemyengland
 darktranquillity
+welcomexdarksouls
+fallout
+batman
