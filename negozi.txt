@@ -485,6 +485,9 @@ teneues.com
 # ===== Trovati in automatico il 09/12/2026 13:19 =====
 tokiohotel.com
 
+# ===== Trovati in automatico il 11/12/2026 00:02 =====
+comiconedizioni.it
+
 # Scartati (valuta non in euro)
 # tcg-corner.com      (dollari)
 # pokemonplug.com     (dollari)
