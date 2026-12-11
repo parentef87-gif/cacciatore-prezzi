@@ -494,6 +494,9 @@ tambu.de
 # ===== Trovati in automatico il 11/12/2026 04:28 =====
 tambu-outdoor.com
 
+# ===== Trovati in automatico il 11/12/2026 16:26 =====
+sodom-shop.com
+
 # Scartati (valuta non in euro)
 # tcg-corner.com      (dollari)
 # pokemonplug.com     (dollari)
