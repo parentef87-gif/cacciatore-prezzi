@@ -500,6 +500,9 @@ sodom-shop.com
 # ===== Trovati in automatico il 11/12/2026 21:56 =====
 vestige.es
 
+# ===== Trovati in automatico il 13/12/2026 17:50 =====
+beyondtheblack-shop.com
+
 # Scartati (valuta non in euro)
 # tcg-corner.com      (dollari)
 # pokemonplug.com     (dollari)
