@@ -503,6 +503,9 @@ vestige.es
 # ===== Trovati in automatico il 13/12/2026 17:50 =====
 beyondtheblack-shop.com
 
+# ===== Trovati in automatico il 14/12/2026 14:55 =====
+shop.taschen.com
+
 # Scartati (valuta non in euro)
 # tcg-corner.com      (dollari)
 # pokemonplug.com     (dollari)
