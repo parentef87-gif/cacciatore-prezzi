@@ -506,6 +506,10 @@ beyondtheblack-shop.com
 # ===== Trovati in automatico il 14/12/2026 14:55 =====
 shop.taschen.com
 
+# ===== Trovati in automatico il 14/12/2026 16:40 =====
+www.desertedfear.de
+caliban-shop.com
+
 # Scartati (valuta non in euro)
 # tcg-corner.com      (dollari)
 # pokemonplug.com     (dollari)
