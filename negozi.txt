@@ -514,6 +514,9 @@ caliban-shop.com
 www.adamo.eu
 store.leiter-verlag.com
 
+# ===== Trovati in automatico il 14/12/2026 20:19 =====
+pierrecardin.com
+
 # Scartati (valuta non in euro)
 # tcg-corner.com      (dollari)
 # pokemonplug.com     (dollari)
