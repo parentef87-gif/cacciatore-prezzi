@@ -510,6 +510,10 @@ shop.taschen.com
 www.desertedfear.de
 caliban-shop.com
 
+# ===== Trovati in automatico il 14/12/2026 18:20 =====
+www.adamo.eu
+store.leiter-verlag.com
+
 # Scartati (valuta non in euro)
 # tcg-corner.com      (dollari)
 # pokemonplug.com     (dollari)
