@@ -520,6 +520,9 @@ pierrecardin.com
 # ===== Trovati in automatico il 15/12/2026 03:27 =====
 giuntialpunto.it
 
+# ===== Trovati in automatico il 15/12/2026 07:28 =====
+homestudyo.com
+
 # Scartati (valuta non in euro)
 # tcg-corner.com      (dollari)
 # pokemonplug.com     (dollari)
