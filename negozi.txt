@@ -523,6 +523,11 @@ giuntialpunto.it
 # ===== Trovati in automatico il 15/12/2026 07:28 =====
 homestudyo.com
 
+# ===== Trovati in automatico il 15/12/2026 15:38 =====
+thenighteternal.com
+eu.asinhell.com
+hugokreit.com
+
 # Scartati (valuta non in euro)
 # tcg-corner.com      (dollari)
 # pokemonplug.com     (dollari)
