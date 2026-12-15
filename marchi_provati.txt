@@ -3494,3 +3494,6 @@ harmsway
 gradience
 igorrr
 hugokreit
+kerrigan
+heilung
+aetherrealm
