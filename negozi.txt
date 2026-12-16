@@ -528,6 +528,11 @@ thenighteternal.com
 eu.asinhell.com
 hugokreit.com
 
+# ===== Trovati in automatico il 16/12/2026 19:41 =====
+sinner.eu
+poppy.pt
+faun.ie
+
 # Scartati (valuta non in euro)
 # tcg-corner.com      (dollari)
 # pokemonplug.com     (dollari)
