@@ -533,6 +533,9 @@ sinner.eu
 poppy.pt
 faun.ie
 
+# ===== Trovati in automatico il 17/12/2026 15:37 =====
+shop.outpump.com
+
 # Scartati (valuta non in euro)
 # tcg-corner.com      (dollari)
 # pokemonplug.com     (dollari)
