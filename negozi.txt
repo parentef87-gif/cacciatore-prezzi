@@ -542,6 +542,42 @@ seltmannpublishers.com
 # ===== Trovati in automatico il 19/12/2026 18:04 =====
 ototo.at
 
+# ===== Trovati in automatico il 19/12/2026 22:28 =====
+queenofgreen.eu
+rami-tea.com
+plus-soda.com
+pittnauer.com
+mogli.de
+misa-shop.com
+misomiso.eu
+nomicoffee.at
+truegum.com
+truecompany.com
+treatfuls.com
+yayakombucha.com
+zerolabs.co
+yukies.at
+vonalpen.com
+vomnikolaus.at
+tartagelatina.com
+sqrcoffee.com
+djoon.com
+forestgum.com
+fairafric.com
+arche.be
+badagoom.eu
+charlesingvar.com
+chillichans.com
+caucawa.at
+buddybuddy.co
+kruut.de
+linisbites.com
+konanna.at
+karmafood.at
+matchasome.com
+manucurist.com
+mama-matters.com
+
 # Scartati (valuta non in euro)
 # tcg-corner.com      (dollari)
 # pokemonplug.com     (dollari)
