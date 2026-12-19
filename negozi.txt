@@ -539,6 +539,9 @@ shop.outpump.com
 # ===== Trovati in automatico il 19/12/2026 13:46 =====
 seltmannpublishers.com
 
+# ===== Trovati in automatico il 19/12/2026 18:04 =====
+ototo.at
+
 # Scartati (valuta non in euro)
 # tcg-corner.com      (dollari)
 # pokemonplug.com     (dollari)
