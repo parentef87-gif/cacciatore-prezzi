@@ -1,8 +1,13 @@
 name: Cacciatore errori di prezzo
 
 on:
+  # 20/12/2026: minuti non tondi (GitHub salta piu spesso i giri a :00/:15/:30/:45)
   schedule:
-    - cron: '*/15 * * * *'
+    - cron: '7,22,37,52 * * * *'
+  # SVEGLIA: se GitHub salta i giri, il mini PC aggiorna .github/sveglia.txt e il giro parte subito
+  push:
+    branches: [main]
+    paths: ['.github/sveglia.txt']
   workflow_dispatch:
     inputs:
       simula:
