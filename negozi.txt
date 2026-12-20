@@ -585,6 +585,11 @@ amanase.com
 hario.fr
 gutoggau.com
 
+# ===== Trovati in automatico il 20/12/2026 05:51 =====
+sodalingerie.com
+shopanntian.com
+hario-europe.com
+
 # Scartati (valuta non in euro)
 # tcg-corner.com      (dollari)
 # pokemonplug.com     (dollari)
