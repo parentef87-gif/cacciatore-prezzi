@@ -578,6 +578,13 @@ matchasome.com
 manucurist.com
 mama-matters.com
 
+# ===== Trovati in automatico il 20/12/2026 00:20 =====
+lemonsour.com
+iloveyouhoney.at
+amanase.com
+hario.fr
+gutoggau.com
+
 # Scartati (valuta non in euro)
 # tcg-corner.com      (dollari)
 # pokemonplug.com     (dollari)
