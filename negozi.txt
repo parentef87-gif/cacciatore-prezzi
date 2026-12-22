@@ -590,6 +590,9 @@ sodalingerie.com
 shopanntian.com
 hario-europe.com
 
+# ===== Trovati in automatico il 22/12/2026 12:17 =====
+tisant.com
+
 # Scartati (valuta non in euro)
 # tcg-corner.com      (dollari)
 # pokemonplug.com     (dollari)
