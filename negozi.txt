@@ -593,6 +593,9 @@ hario-europe.com
 # ===== Trovati in automatico il 22/12/2026 12:17 =====
 tisant.com
 
+# ===== Trovati in automatico il 23/12/2026 14:38 =====
+goddethroned.com
+
 # Scartati (valuta non in euro)
 # tcg-corner.com      (dollari)
 # pokemonplug.com     (dollari)
