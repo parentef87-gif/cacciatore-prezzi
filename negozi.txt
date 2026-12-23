@@ -596,6 +596,9 @@ tisant.com
 # ===== Trovati in automatico il 23/12/2026 14:38 =====
 goddethroned.com
 
+# ===== Trovati in automatico il 23/12/2026 20:23 =====
+eu.magdabutrym.com
+
 # Scartati (valuta non in euro)
 # tcg-corner.com      (dollari)
 # pokemonplug.com     (dollari)
